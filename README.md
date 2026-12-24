@@ -11,6 +11,7 @@ I put this together to practice day-to-day corporate security tasks: writing cle
 - `risk-management/risk-register.md` - Information security risk register with Likelihood/Impact scoring, ISO 27001:2022 Annex A mappings, and mitigation plans.
 - `vulnerability-management/vulnerability-triage-report.md` - Triage report based on real `nmap` and vulnerability scans run against my local home lab, separating false positives from actionable fixes.
 - `tprm-vendor-review/vendor-risk-assessment-template.md` - Vendor security and privacy assessment for a simulated SaaS **AI Meeting Assistant** (NoteFlow AI), aligned with ISO 27001:2022 (A.5.19–5.22), SOC 2 (CC9.2), GDPR, and EU AI Act / ISO/IEC 42001 basics. Includes a 10-domain security questionnaire, risk ratings, and a conditional approval decision.
+- `audit-readiness/soc2-iso27001-evidence-tracker.md` - Simulated SOC 2 / ISO 27001:2022 audit evidence tracker mapping core controls to verifiable artifacts across Google Workspace, macOS (MDM), and Linux/Docker infrastructure.
 
 ## Related Technical Lab
 
